@@ -6,5 +6,15 @@
     <true/>
     <key>com.apple.security.files.user-selected.read-write</key>
     <true/>
+    <!--
+    Shared with the app (see SharedPaths.swift): the request key, the user's
+    templates, the sidebar favorites and the recently chosen destinations.
+    Read-write, because the extension creates the request key if the app
+    hasn't run yet.
+    -->
+    <key>com.apple.security.temporary-exception.files.home-relative-path.read-write</key>
+    <array>
+        <string>/Library/Application Support/Context Tweaks/</string>
+    </array>
 </dict>
 </plist>

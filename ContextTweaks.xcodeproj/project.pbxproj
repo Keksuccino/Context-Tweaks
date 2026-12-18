@@ -16,6 +16,49 @@
 		AA0000000000000000000007 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AI0000000000000000000001 /* Localizable.strings */; };
 		AA0000000000000000000008 /* ContextTweaks.icns in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000021 /* ContextTweaks.icns */; };
 		AA0000000000000000000009 /* ContextTweaks.icns in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000021 /* ContextTweaks.icns */; };
+		BA0000000000000000000002 /* SharedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* SharedPaths.swift */; };
+		BA0000000000000000000003 /* SharedPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* SharedPaths.swift */; };
+		BA0000000000000000000005 /* RequestKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004 /* RequestKey.swift */; };
+		BA0000000000000000000006 /* RequestKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004 /* RequestKey.swift */; };
+		BA0000000000000000000008 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* Localization.swift */; };
+		BA0000000000000000000009 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* Localization.swift */; };
+		BA0000000000000000000011 /* AppRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* AppRequest.swift */; };
+		BA0000000000000000000012 /* AppRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* AppRequest.swift */; };
+		BA0000000000000000000014 /* NewFileKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewFileKind.swift */; };
+		BA0000000000000000000015 /* NewFileKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewFileKind.swift */; };
+		BA0000000000000000000017 /* PreferredEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000016 /* PreferredEditor.swift */; };
+		BA0000000000000000000018 /* PreferredEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000016 /* PreferredEditor.swift */; };
+		BA0000000000000000000020 /* RecentDestinations.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000019 /* RecentDestinations.swift */; };
+		BA0000000000000000000021 /* RecentDestinations.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000019 /* RecentDestinations.swift */; };
+		BA0000000000000000000023 /* TemplateLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000022 /* TemplateLibrary.swift */; };
+		BA0000000000000000000024 /* TemplateLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000022 /* TemplateLibrary.swift */; };
+		BA0000000000000000000026 /* ArchiveFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000025 /* ArchiveFormat.swift */; };
+		BA0000000000000000000027 /* ArchiveFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000025 /* ArchiveFormat.swift */; };
+		BA0000000000000000000029 /* MenuActionRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000028 /* MenuActionRegistry.swift */; };
+		BA0000000000000000000031 /* CutClipboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000030 /* CutClipboard.swift */; };
+		BA0000000000000000000033 /* DestinationCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000032 /* DestinationCatalog.swift */; };
+		BA0000000000000000000035 /* AppRequester.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000034 /* AppRequester.swift */; };
+		BA0000000000000000000037 /* ContextMenuBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000036 /* ContextMenuBuilder.swift */; };
+		BA0000000000000000000039 /* AppLifetime.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000038 /* AppLifetime.swift */; };
+		BA0000000000000000000041 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000040 /* AppDelegate.swift */; };
+		BA0000000000000000000043 /* FloatingWindows.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000042 /* FloatingWindows.swift */; };
+		BA0000000000000000000045 /* AlertPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000044 /* AlertPresenter.swift */; };
+		BA0000000000000000000047 /* ProgressCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000046 /* ProgressCenter.swift */; };
+		BA0000000000000000000049 /* FileNaming.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000048 /* FileNaming.swift */; };
+		BA0000000000000000000051 /* NewItemCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000050 /* NewItemCreator.swift */; };
+		BA0000000000000000000053 /* RenameStarter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000052 /* RenameStarter.swift */; };
+		BA0000000000000000000055 /* ConflictResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000054 /* ConflictResolver.swift */; };
+		BA0000000000000000000057 /* FileTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000056 /* FileTransfer.swift */; };
+		BA0000000000000000000059 /* DestinationPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000058 /* DestinationPicker.swift */; };
+		BA0000000000000000000061 /* ArchiveExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000060 /* ArchiveExtractor.swift */; };
+		BA0000000000000000000063 /* ChecksumCopier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000062 /* ChecksumCopier.swift */; };
+		BA0000000000000000000065 /* SidebarFavorites.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000064 /* SidebarFavorites.swift */; };
+		BA0000000000000000000067 /* OpenFilesScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000066 /* OpenFilesScanner.swift */; };
+		BA0000000000000000000069 /* OpenFilesWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000068 /* OpenFilesWindow.swift */; };
+		BA0000000000000000000071 /* RequestHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000070 /* RequestHandler.swift */; };
+		BA0000000000000000000073 /* PreviewHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000072 /* PreviewHarness.swift */; };
+		BA0000000000000000000100 /* SidebarFavoritesList.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000100 /* SidebarFavoritesList.swift */; };
+		BA0000000000000000000101 /* SidebarFavoritesList.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000100 /* SidebarFavoritesList.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,6 +109,39 @@
 		AB0000000000000000000021 /* ContextTweaks.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = ContextTweaks.icns; sourceTree = "<group>"; };
 		AB0000000000000000000022 /* ContextTweaksIcon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ContextTweaksIcon.png; sourceTree = "<group>"; };
 		AB0000000000000000000023 /* ContextTweaksIconSource.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ContextTweaksIconSource.png; sourceTree = "<group>"; };
+		BB0000000000000000000001 /* SharedPaths.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedPaths.swift; sourceTree = "<group>"; };
+		BB0000000000000000000004 /* RequestKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestKey.swift; sourceTree = "<group>"; };
+		BB0000000000000000000007 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		BB0000000000000000000010 /* AppRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRequest.swift; sourceTree = "<group>"; };
+		BB0000000000000000000013 /* NewFileKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFileKind.swift; sourceTree = "<group>"; };
+		BB0000000000000000000016 /* PreferredEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferredEditor.swift; sourceTree = "<group>"; };
+		BB0000000000000000000019 /* RecentDestinations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentDestinations.swift; sourceTree = "<group>"; };
+		BB0000000000000000000022 /* TemplateLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateLibrary.swift; sourceTree = "<group>"; };
+		BB0000000000000000000025 /* ArchiveFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveFormat.swift; sourceTree = "<group>"; };
+		BB0000000000000000000028 /* MenuActionRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuActionRegistry.swift; sourceTree = "<group>"; };
+		BB0000000000000000000030 /* CutClipboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CutClipboard.swift; sourceTree = "<group>"; };
+		BB0000000000000000000032 /* DestinationCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationCatalog.swift; sourceTree = "<group>"; };
+		BB0000000000000000000034 /* AppRequester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRequester.swift; sourceTree = "<group>"; };
+		BB0000000000000000000036 /* ContextMenuBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContextMenuBuilder.swift; sourceTree = "<group>"; };
+		BB0000000000000000000038 /* AppLifetime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLifetime.swift; sourceTree = "<group>"; };
+		BB0000000000000000000040 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB0000000000000000000042 /* FloatingWindows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWindows.swift; sourceTree = "<group>"; };
+		BB0000000000000000000044 /* AlertPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPresenter.swift; sourceTree = "<group>"; };
+		BB0000000000000000000046 /* ProgressCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressCenter.swift; sourceTree = "<group>"; };
+		BB0000000000000000000048 /* FileNaming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileNaming.swift; sourceTree = "<group>"; };
+		BB0000000000000000000050 /* NewItemCreator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemCreator.swift; sourceTree = "<group>"; };
+		BB0000000000000000000052 /* RenameStarter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenameStarter.swift; sourceTree = "<group>"; };
+		BB0000000000000000000054 /* ConflictResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConflictResolver.swift; sourceTree = "<group>"; };
+		BB0000000000000000000056 /* FileTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTransfer.swift; sourceTree = "<group>"; };
+		BB0000000000000000000058 /* DestinationPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationPicker.swift; sourceTree = "<group>"; };
+		BB0000000000000000000060 /* ArchiveExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveExtractor.swift; sourceTree = "<group>"; };
+		BB0000000000000000000062 /* ChecksumCopier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecksumCopier.swift; sourceTree = "<group>"; };
+		BB0000000000000000000064 /* SidebarFavorites.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarFavorites.swift; sourceTree = "<group>"; };
+		BB0000000000000000000066 /* OpenFilesScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFilesScanner.swift; sourceTree = "<group>"; };
+		BB0000000000000000000068 /* OpenFilesWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFilesWindow.swift; sourceTree = "<group>"; };
+		BB0000000000000000000070 /* RequestHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestHandler.swift; sourceTree = "<group>"; };
+		BB0000000000000000000072 /* PreviewHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewHarness.swift; sourceTree = "<group>"; };
+		BB0000000000000000000100 /* SidebarFavoritesList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarFavoritesList.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,6 +169,7 @@
 			children = (
 				AD0000000000000000000002 /* ContextTweaks */,
 				AD0000000000000000000003 /* ContextTweaksFinderExtension */,
+				BC0000000000000000000001 /* Shared */,
 				AI0000000000000000000001 /* Localizable.strings */,
 				AJ0000000000000000000001 /* Assets */,
 				AD0000000000000000000004 /* Frameworks */,
@@ -104,6 +181,24 @@
 			isa = PBXGroup;
 			children = (
 				AB0000000000000000000001 /* main.swift */,
+				BB0000000000000000000038 /* AppLifetime.swift */,
+				BB0000000000000000000040 /* AppDelegate.swift */,
+				BB0000000000000000000042 /* FloatingWindows.swift */,
+				BB0000000000000000000044 /* AlertPresenter.swift */,
+				BB0000000000000000000046 /* ProgressCenter.swift */,
+				BB0000000000000000000048 /* FileNaming.swift */,
+				BB0000000000000000000050 /* NewItemCreator.swift */,
+				BB0000000000000000000052 /* RenameStarter.swift */,
+				BB0000000000000000000054 /* ConflictResolver.swift */,
+				BB0000000000000000000056 /* FileTransfer.swift */,
+				BB0000000000000000000058 /* DestinationPicker.swift */,
+				BB0000000000000000000060 /* ArchiveExtractor.swift */,
+				BB0000000000000000000062 /* ChecksumCopier.swift */,
+				BB0000000000000000000064 /* SidebarFavorites.swift */,
+				BB0000000000000000000066 /* OpenFilesScanner.swift */,
+				BB0000000000000000000068 /* OpenFilesWindow.swift */,
+				BB0000000000000000000070 /* RequestHandler.swift */,
+				BB0000000000000000000072 /* PreviewHarness.swift */,
 				AB0000000000000000000002 /* Info.plist */,
 				AB0000000000000000000003 /* ContextTweaks.entitlements */,
 			);
@@ -114,6 +209,11 @@
 			isa = PBXGroup;
 			children = (
 				AB0000000000000000000004 /* FinderSync.swift */,
+				BB0000000000000000000028 /* MenuActionRegistry.swift */,
+				BB0000000000000000000030 /* CutClipboard.swift */,
+				BB0000000000000000000032 /* DestinationCatalog.swift */,
+				BB0000000000000000000034 /* AppRequester.swift */,
+				BB0000000000000000000036 /* ContextMenuBuilder.swift */,
 				AB0000000000000000000005 /* Info.plist */,
 				AB0000000000000000000006 /* ContextTweaksFinderExtension.entitlements */,
 			);
@@ -145,6 +245,23 @@
 				AB0000000000000000000023 /* ContextTweaksIconSource.png */,
 			);
 			path = Assets;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000001 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000001 /* SharedPaths.swift */,
+				BB0000000000000000000004 /* RequestKey.swift */,
+				BB0000000000000000000007 /* Localization.swift */,
+				BB0000000000000000000010 /* AppRequest.swift */,
+				BB0000000000000000000013 /* NewFileKind.swift */,
+				BB0000000000000000000016 /* PreferredEditor.swift */,
+				BB0000000000000000000019 /* RecentDestinations.swift */,
+				BB0000000000000000000022 /* TemplateLibrary.swift */,
+				BB0000000000000000000025 /* ArchiveFormat.swift */,
+				BB0000000000000000000100 /* SidebarFavoritesList.swift */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -260,6 +377,34 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA0000000000000000000001 /* main.swift in Sources */,
+				BA0000000000000000000100 /* SidebarFavoritesList.swift in Sources */,
+				BA0000000000000000000002 /* SharedPaths.swift in Sources */,
+				BA0000000000000000000005 /* RequestKey.swift in Sources */,
+				BA0000000000000000000008 /* Localization.swift in Sources */,
+				BA0000000000000000000011 /* AppRequest.swift in Sources */,
+				BA0000000000000000000014 /* NewFileKind.swift in Sources */,
+				BA0000000000000000000017 /* PreferredEditor.swift in Sources */,
+				BA0000000000000000000020 /* RecentDestinations.swift in Sources */,
+				BA0000000000000000000023 /* TemplateLibrary.swift in Sources */,
+				BA0000000000000000000026 /* ArchiveFormat.swift in Sources */,
+				BA0000000000000000000039 /* AppLifetime.swift in Sources */,
+				BA0000000000000000000041 /* AppDelegate.swift in Sources */,
+				BA0000000000000000000043 /* FloatingWindows.swift in Sources */,
+				BA0000000000000000000045 /* AlertPresenter.swift in Sources */,
+				BA0000000000000000000047 /* ProgressCenter.swift in Sources */,
+				BA0000000000000000000049 /* FileNaming.swift in Sources */,
+				BA0000000000000000000051 /* NewItemCreator.swift in Sources */,
+				BA0000000000000000000053 /* RenameStarter.swift in Sources */,
+				BA0000000000000000000055 /* ConflictResolver.swift in Sources */,
+				BA0000000000000000000057 /* FileTransfer.swift in Sources */,
+				BA0000000000000000000059 /* DestinationPicker.swift in Sources */,
+				BA0000000000000000000061 /* ArchiveExtractor.swift in Sources */,
+				BA0000000000000000000063 /* ChecksumCopier.swift in Sources */,
+				BA0000000000000000000065 /* SidebarFavorites.swift in Sources */,
+				BA0000000000000000000067 /* OpenFilesScanner.swift in Sources */,
+				BA0000000000000000000069 /* OpenFilesWindow.swift in Sources */,
+				BA0000000000000000000071 /* RequestHandler.swift in Sources */,
+				BA0000000000000000000073 /* PreviewHarness.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,6 +413,21 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA0000000000000000000002 /* FinderSync.swift in Sources */,
+				BA0000000000000000000101 /* SidebarFavoritesList.swift in Sources */,
+				BA0000000000000000000003 /* SharedPaths.swift in Sources */,
+				BA0000000000000000000006 /* RequestKey.swift in Sources */,
+				BA0000000000000000000009 /* Localization.swift in Sources */,
+				BA0000000000000000000012 /* AppRequest.swift in Sources */,
+				BA0000000000000000000015 /* NewFileKind.swift in Sources */,
+				BA0000000000000000000018 /* PreferredEditor.swift in Sources */,
+				BA0000000000000000000021 /* RecentDestinations.swift in Sources */,
+				BA0000000000000000000024 /* TemplateLibrary.swift in Sources */,
+				BA0000000000000000000027 /* ArchiveFormat.swift in Sources */,
+				BA0000000000000000000029 /* MenuActionRegistry.swift in Sources */,
+				BA0000000000000000000031 /* CutClipboard.swift in Sources */,
+				BA0000000000000000000033 /* DestinationCatalog.swift in Sources */,
+				BA0000000000000000000035 /* AppRequester.swift in Sources */,
+				BA0000000000000000000037 /* ContextMenuBuilder.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
