@@ -8,6 +8,23 @@
     <string>Context Tweaks</string>
     <key>CFBundleIconFile</key>
     <string>ContextTweaks.icns</string>
+    <!--
+    Finder gives every folder that the Finder Sync extension registers as a
+    monitoring root an icon from this app in the sidebar. The extension has to
+    register every volume root, so without this symbol drives such as external
+    disks would show the full-color app icon there. Finder uses the declared
+    symbol instead, so they keep a drive symbol. The app icon itself still comes
+    from CFBundleIconFile. An `sbtp` sidebar template in the icns does not work
+    for this: IconServices ignores it for the icon that Finder requests.
+    -->
+    <key>CFBundleIcons</key>
+    <dict>
+        <key>CFBundlePrimaryIcon</key>
+        <dict>
+            <key>CFBundleSymbolName</key>
+            <string>externaldrive</string>
+        </dict>
+    </dict>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
