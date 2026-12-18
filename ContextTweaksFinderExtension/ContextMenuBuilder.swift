@@ -142,14 +142,9 @@ final class ContextMenuBuilder {
     // MARK: - Entries
 
     private func newSubmenu(in folder: URL) -> NSMenuItem {
-        var entries = NewFileKind.allCases.map { kind in
-            actionItem(kind.menuTitle, image: icon(for: kind.contentType)) {
-                var request = AppRequest(action: .newFile)
-                request.fileKind = kind
-                request.destination = folder
-                AppRequester.send(request)
-            }
-        }
+        // A folder first, then the file types, like Windows' New menu.
+        var entries = [newItemEntry(.folder, in: folder), .separator()]
+        entries += NewItemKind.fileKinds.map { newItemEntry($0, in: folder) }
 
         let templates = TemplateLibrary.templates()
         if !templates.isEmpty {
@@ -170,6 +165,15 @@ final class ContextMenuBuilder {
         })
 
         return submenuItem(localized("menu_new"), symbol: "doc.badge.plus", entries: entries)
+    }
+
+    private func newItemEntry(_ kind: NewItemKind, in folder: URL) -> NSMenuItem {
+        actionItem(kind.menuTitle, image: icon(for: kind.contentType)) {
+            var request = AppRequest(action: .newItem)
+            request.itemKind = kind
+            request.destination = folder
+            AppRequester.send(request)
+        }
     }
 
     private func pasteItems(into folder: URL, revealsResults: Bool) -> [NSMenuItem] {

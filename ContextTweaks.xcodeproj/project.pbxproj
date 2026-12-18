@@ -24,8 +24,8 @@
 		BA0000000000000000000009 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000007 /* Localization.swift */; };
 		BA0000000000000000000011 /* AppRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* AppRequest.swift */; };
 		BA0000000000000000000012 /* AppRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000010 /* AppRequest.swift */; };
-		BA0000000000000000000014 /* NewFileKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewFileKind.swift */; };
-		BA0000000000000000000015 /* NewFileKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewFileKind.swift */; };
+		BA0000000000000000000014 /* NewItemKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewItemKind.swift */; };
+		BA0000000000000000000015 /* NewItemKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000013 /* NewItemKind.swift */; };
 		BA0000000000000000000017 /* PreferredEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000016 /* PreferredEditor.swift */; };
 		BA0000000000000000000018 /* PreferredEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000016 /* PreferredEditor.swift */; };
 		BA0000000000000000000020 /* RecentDestinations.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000019 /* RecentDestinations.swift */; };
@@ -113,7 +113,7 @@
 		BB0000000000000000000004 /* RequestKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestKey.swift; sourceTree = "<group>"; };
 		BB0000000000000000000007 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
 		BB0000000000000000000010 /* AppRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRequest.swift; sourceTree = "<group>"; };
-		BB0000000000000000000013 /* NewFileKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewFileKind.swift; sourceTree = "<group>"; };
+		BB0000000000000000000013 /* NewItemKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewItemKind.swift; sourceTree = "<group>"; };
 		BB0000000000000000000016 /* PreferredEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferredEditor.swift; sourceTree = "<group>"; };
 		BB0000000000000000000019 /* RecentDestinations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentDestinations.swift; sourceTree = "<group>"; };
 		BB0000000000000000000022 /* TemplateLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateLibrary.swift; sourceTree = "<group>"; };
@@ -254,7 +254,7 @@
 				BB0000000000000000000004 /* RequestKey.swift */,
 				BB0000000000000000000007 /* Localization.swift */,
 				BB0000000000000000000010 /* AppRequest.swift */,
-				BB0000000000000000000013 /* NewFileKind.swift */,
+				BB0000000000000000000013 /* NewItemKind.swift */,
 				BB0000000000000000000016 /* PreferredEditor.swift */,
 				BB0000000000000000000019 /* RecentDestinations.swift */,
 				BB0000000000000000000022 /* TemplateLibrary.swift */,
@@ -382,7 +382,7 @@
 				BA0000000000000000000005 /* RequestKey.swift in Sources */,
 				BA0000000000000000000008 /* Localization.swift in Sources */,
 				BA0000000000000000000011 /* AppRequest.swift in Sources */,
-				BA0000000000000000000014 /* NewFileKind.swift in Sources */,
+				BA0000000000000000000014 /* NewItemKind.swift in Sources */,
 				BA0000000000000000000017 /* PreferredEditor.swift in Sources */,
 				BA0000000000000000000020 /* RecentDestinations.swift in Sources */,
 				BA0000000000000000000023 /* TemplateLibrary.swift in Sources */,
@@ -418,7 +418,7 @@
 				BA0000000000000000000006 /* RequestKey.swift in Sources */,
 				BA0000000000000000000009 /* Localization.swift in Sources */,
 				BA0000000000000000000012 /* AppRequest.swift in Sources */,
-				BA0000000000000000000015 /* NewFileKind.swift in Sources */,
+				BA0000000000000000000015 /* NewItemKind.swift in Sources */,
 				BA0000000000000000000018 /* PreferredEditor.swift in Sources */,
 				BA0000000000000000000021 /* RecentDestinations.swift in Sources */,
 				BA0000000000000000000024 /* TemplateLibrary.swift in Sources */,

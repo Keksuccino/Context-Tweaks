@@ -1,11 +1,13 @@
 "new_file" = "New File";
 "copy_path_to_clipboard" = "Copy Path to Clipboard";
 "menu_new" = "New";
+"menu_new_folder" = "Folder";
 "menu_new_empty_file" = "Empty File";
 "menu_new_text_document" = "Text Document";
 "menu_new_markdown_document" = "Markdown Document";
 "menu_new_rich_text_document" = "Rich Text Document";
 "menu_open_templates_folder" = "Open Templates Folder";
+"name_new_folder" = "untitled folder";
 "name_new_text_document" = "New Text Document";
 "name_new_markdown_document" = "New Markdown Document";
 "name_new_rich_text_document" = "New Rich Text Document";

@@ -1,11 +1,13 @@
 "new_file" = "Nuevo archivo";
 "copy_path_to_clipboard" = "Copiar ruta al portapapeles";
 "menu_new" = "Nuevo";
+"menu_new_folder" = "Carpeta";
 "menu_new_empty_file" = "Archivo vacío";
 "menu_new_text_document" = "Documento de texto";
 "menu_new_markdown_document" = "Documento Markdown";
 "menu_new_rich_text_document" = "Documento de texto enriquecido";
 "menu_open_templates_folder" = "Abrir carpeta de plantillas";
+"name_new_folder" = "carpeta sin título";
 "name_new_text_document" = "Nuevo documento de texto";
 "name_new_markdown_document" = "Nuevo documento Markdown";
 "name_new_rich_text_document" = "Nuevo documento de texto enriquecido";

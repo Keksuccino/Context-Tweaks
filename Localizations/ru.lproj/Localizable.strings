@@ -1,11 +1,13 @@
 "new_file" = "Новый файл";
 "copy_path_to_clipboard" = "Копировать путь в буфер обмена";
 "menu_new" = "Создать";
+"menu_new_folder" = "Папку";
 "menu_new_empty_file" = "Пустой файл";
 "menu_new_text_document" = "Текстовый документ";
 "menu_new_markdown_document" = "Документ Markdown";
 "menu_new_rich_text_document" = "Документ RTF";
 "menu_open_templates_folder" = "Открыть папку шаблонов";
+"name_new_folder" = "Новая папка";
 "name_new_text_document" = "Новый текстовый документ";
 "name_new_markdown_document" = "Новый документ Markdown";
 "name_new_rich_text_document" = "Новый документ RTF";

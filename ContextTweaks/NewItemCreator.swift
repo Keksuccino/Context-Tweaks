@@ -1,25 +1,33 @@
 import AppKit
 
-/// Creates new files from the built-in types and the user's templates, and
-/// aliases for Paste as Alias.
+/// Creates new folders and files from the built-in types and the user's
+/// templates, and aliases for Paste as Alias.
 enum NewItemCreator {
-    static func createFile(_ kind: NewFileKind, in folder: URL) throws -> URL {
+    static func createItem(_ kind: NewItemKind, in folder: URL) throws -> URL {
         let name = kind.pathExtension.map { "\(kind.baseName).\($0)" } ?? kind.baseName
         let contents = kind.initialContents()
 
         for number in 1...10_000 {
-            let url = folder.appendingPathComponent(FileNaming.numberedName(name, number: number, splitsExtension: true))
+            let url = folder.appendingPathComponent(
+                FileNaming.numberedName(name, number: number, splitsExtension: kind != .folder)
+            )
 
-            // O_EXCL makes "is this name free" and "take it" one step, so two
-            // quick clicks can't end up writing to the same file.
-            let descriptor = open(url.path, O_WRONLY | O_CREAT | O_EXCL, 0o644)
-            if descriptor >= 0 {
-                defer { close(descriptor) }
-                let written = contents.withUnsafeBytes { write(descriptor, $0.baseAddress, $0.count) }
-                guard written == contents.count else {
-                    throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO)
+            // mkdir and O_EXCL make "is this name free" and "take it" one
+            // step, so two quick clicks can't end up with the same item.
+            if kind == .folder {
+                if mkdir(url.path, 0o777) == 0 {
+                    return url
                 }
-                return url
+            } else {
+                let descriptor = open(url.path, O_WRONLY | O_CREAT | O_EXCL, 0o644)
+                if descriptor >= 0 {
+                    defer { close(descriptor) }
+                    let written = contents.withUnsafeBytes { write(descriptor, $0.baseAddress, $0.count) }
+                    guard written == contents.count else {
+                        throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO)
+                    }
+                    return url
+                }
             }
             guard errno == EEXIST else {
                 throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO)

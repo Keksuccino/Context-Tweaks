@@ -8,7 +8,7 @@ import Foundation
 /// ignores requests without the right one.
 struct AppRequest {
     enum Action: String {
-        case newFile = "new-file"
+        case newItem = "new-item"
         case newFromTemplate = "new-from-template"
         case openTemplatesFolder = "open-templates"
         case pasteCutItems = "paste-cut"
@@ -31,7 +31,7 @@ struct AppRequest {
         static let item = "item"
         static let destination = "destination"
         static let choosesDestination = "choose"
-        static let fileKind = "kind"
+        static let itemKind = "kind"
         static let editor = "editor"
         static let pasteboardChangeCount = "change-count"
         static let revealsResults = "reveal"
@@ -44,7 +44,7 @@ struct AppRequest {
     var destination: URL?
     /// Asks the user for the destination instead of using `destination`.
     var choosesDestination = false
-    var fileKind: NewFileKind?
+    var itemKind: NewItemKind?
     var editorBundleIdentifier: String?
     /// The pasteboard change count after Cut. The app clears the pasteboard
     /// after a paste only if nobody has copied something else since then.
@@ -71,8 +71,8 @@ struct AppRequest {
         if choosesDestination {
             queryItems.append(URLQueryItem(name: Field.choosesDestination, value: "1"))
         }
-        if let fileKind {
-            queryItems.append(URLQueryItem(name: Field.fileKind, value: fileKind.rawValue))
+        if let itemKind {
+            queryItems.append(URLQueryItem(name: Field.itemKind, value: itemKind.rawValue))
         }
         if let editorBundleIdentifier {
             queryItems.append(URLQueryItem(name: Field.editor, value: editorBundleIdentifier))
@@ -114,7 +114,7 @@ struct AppRequest {
         items = queryItems.filter { $0.name == Field.item }.compactMap { fileURL($0.value) }
         destination = fileURL(value(Field.destination))
         choosesDestination = value(Field.choosesDestination) == "1"
-        fileKind = value(Field.fileKind).flatMap(NewFileKind.init(rawValue:))
+        itemKind = value(Field.itemKind).flatMap(NewItemKind.init(rawValue:))
         editorBundleIdentifier = value(Field.editor)
         pasteboardChangeCount = value(Field.pasteboardChangeCount).flatMap(Int.init)
         revealsResults = value(Field.revealsResults) == "1"

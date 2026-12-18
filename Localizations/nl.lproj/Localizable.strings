@@ -1,11 +1,13 @@
 "new_file" = "Nieuw bestand";
 "copy_path_to_clipboard" = "Kopieer pad naar klembord";
 "menu_new" = "Nieuw";
+"menu_new_folder" = "Map";
 "menu_new_empty_file" = "Leeg bestand";
 "menu_new_text_document" = "Tekstdocument";
 "menu_new_markdown_document" = "Markdown-document";
 "menu_new_rich_text_document" = "RTF-document";
 "menu_open_templates_folder" = "Open sjablonenmap";
+"name_new_folder" = "naamloze map";
 "name_new_text_document" = "Nieuw tekstdocument";
 "name_new_markdown_document" = "Nieuw Markdown-document";
 "name_new_rich_text_document" = "Nieuw RTF-document";

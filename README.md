@@ -10,7 +10,7 @@ Right-click files, folders or the empty area of a Finder window:
 
 | Command | What it does |
 |---|---|
-| **New ▸** | Creates an empty file, a text, Markdown or rich text document, or a copy of one of your templates. New files start in rename mode, like Finder's New Folder. |
+| **New ▸** | Creates a folder, an empty file, a text, Markdown or rich text document, or a copy of one of your templates. New items start in rename mode, like Finder's New Folder. |
 | **Cut** and **Paste Cut Items** | Moves files with cut and paste. Copying anything else cancels the cut, like on Windows. |
 | **Paste as Alias** | Pastes copied or cut items as aliases. |
 | **Copy To ▸** and **Move To ▸** | Copies or moves items to a sidebar favorite, a drive, a recently chosen folder or any folder you pick. |

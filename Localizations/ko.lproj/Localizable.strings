@@ -1,11 +1,13 @@
 "new_file" = "새로운 파일";
 "copy_path_to_clipboard" = "경로를 클립보드에 복사";
 "menu_new" = "새로 만들기";
+"menu_new_folder" = "폴더";
 "menu_new_empty_file" = "빈 파일";
 "menu_new_text_document" = "텍스트 문서";
 "menu_new_markdown_document" = "Markdown 문서";
 "menu_new_rich_text_document" = "리치 텍스트 문서";
 "menu_open_templates_folder" = "템플릿 폴더 열기";
+"name_new_folder" = "무제 폴더";
 "name_new_text_document" = "새로운 텍스트 문서";
 "name_new_markdown_document" = "새로운 Markdown 문서";
 "name_new_rich_text_document" = "새로운 리치 텍스트 문서";

@@ -1,11 +1,13 @@
 "new_file" = "Nowy plik";
 "copy_path_to_clipboard" = "Kopiuj ścieżkę do schowka";
 "menu_new" = "Nowy";
+"menu_new_folder" = "Folder";
 "menu_new_empty_file" = "Pusty plik";
 "menu_new_text_document" = "Dokument tekstowy";
 "menu_new_markdown_document" = "Dokument Markdown";
 "menu_new_rich_text_document" = "Dokument RTF";
 "menu_open_templates_folder" = "Otwórz folder szablonów";
+"name_new_folder" = "folder bez nazwy";
 "name_new_text_document" = "Nowy dokument tekstowy";
 "name_new_markdown_document" = "Nowy dokument Markdown";
 "name_new_rich_text_document" = "Nowy dokument RTF";

@@ -1,11 +1,13 @@
 "new_file" = "新規ファイル";
 "copy_path_to_clipboard" = "パスをクリップボードにコピー";
 "menu_new" = "新規";
+"menu_new_folder" = "フォルダ";
 "menu_new_empty_file" = "空のファイル";
 "menu_new_text_document" = "テキスト書類";
 "menu_new_markdown_document" = "Markdown書類";
 "menu_new_rich_text_document" = "リッチテキスト書類";
 "menu_open_templates_folder" = "テンプレートフォルダを開く";
+"name_new_folder" = "名称未設定フォルダ";
 "name_new_text_document" = "新規テキスト書類";
 "name_new_markdown_document" = "新規Markdown書類";
 "name_new_rich_text_document" = "新規リッチテキスト書類";

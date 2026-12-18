@@ -1,11 +1,13 @@
 "new_file" = "Neue Datei";
 "copy_path_to_clipboard" = "Pfad in die Zwischenablage kopieren";
 "menu_new" = "Neu";
+"menu_new_folder" = "Ordner";
 "menu_new_empty_file" = "Leere Datei";
 "menu_new_text_document" = "Textdokument";
 "menu_new_markdown_document" = "Markdown-Dokument";
 "menu_new_rich_text_document" = "RTF-Dokument";
 "menu_open_templates_folder" = "Vorlagenordner öffnen";
+"name_new_folder" = "Neuer Ordner";
 "name_new_text_document" = "Neues Textdokument";
 "name_new_markdown_document" = "Neues Markdown-Dokument";
 "name_new_rich_text_document" = "Neues RTF-Dokument";

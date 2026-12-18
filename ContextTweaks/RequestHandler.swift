@@ -13,11 +13,11 @@ enum RequestHandler {
         logger.notice("Handling a \(request.action.rawValue, privacy: .public) request for \(request.items.count) item(s)")
 
         switch request.action {
-        case .newFile:
-            guard let folder = request.destination, let kind = request.fileKind else {
+        case .newItem:
+            guard let folder = request.destination, let kind = request.itemKind else {
                 return
             }
-            createItem(in: folder) { try NewItemCreator.createFile(kind, in: folder) }
+            createItem(in: folder) { try NewItemCreator.createItem(kind, in: folder) }
 
         case .newFromTemplate:
             guard let folder = request.destination,

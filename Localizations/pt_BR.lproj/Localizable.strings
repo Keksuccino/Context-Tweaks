@@ -1,11 +1,13 @@
 "new_file" = "Novo Arquivo";
 "copy_path_to_clipboard" = "Copiar caminho para a área de transferência";
 "menu_new" = "Novo";
+"menu_new_folder" = "Pasta";
 "menu_new_empty_file" = "Arquivo Vazio";
 "menu_new_text_document" = "Documento de Texto";
 "menu_new_markdown_document" = "Documento Markdown";
 "menu_new_rich_text_document" = "Documento RTF";
 "menu_open_templates_folder" = "Abrir Pasta de Modelos";
+"name_new_folder" = "pasta sem título";
 "name_new_text_document" = "Novo Documento de Texto";
 "name_new_markdown_document" = "Novo Documento Markdown";
 "name_new_rich_text_document" = "Novo Documento RTF";
